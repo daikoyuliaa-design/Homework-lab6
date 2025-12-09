@@ -115,6 +115,7 @@ def main():
         f.write("Рядок 1: Початковий вміст.\n")
 
     if os.path.exists(LOG_FILENAME):
+        os.remove(LOG_FILENAME)
         print(f"Попередній лог-файл '{LOG_FILENAME}' видалено.")
 
     print("\nТест 1: Успішні операції")
